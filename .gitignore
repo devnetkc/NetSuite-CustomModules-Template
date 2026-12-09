@@ -135,6 +135,6 @@ dist
 .yarn/install-state.gz
 .pnp.*
 
-## cfmRAV Ignores
+## RAV Ignores
 # Ignore my test code files
 *rv-test*
