@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <testsuites>
-  <testsuite id="0" name="/home/runner/work/NetSuite-CustomModules-Template/NetSuite-CustomModules-Template/__tests__/Modules/aModule-test.js" errors="0" package="/home/runner/work/NetSuite-CustomModules-Template/NetSuite-CustomModules-Template/__tests__/Modules/aModule-test.js" hostname="localhost" tests="5" failures="0" time="0.37" timestamp="2026-12-09T19:25:01">
+  <testsuite id="0" name="/home/runner/work/NetSuite-CustomModules-Template/NetSuite-CustomModules-Template/__tests__/Modules/aModule-test.js" errors="0" package="/home/runner/work/NetSuite-CustomModules-Template/NetSuite-CustomModules-Template/__tests__/Modules/aModule-test.js" hostname="localhost" tests="5" failures="0" time="0.64" timestamp="2023-12-04T04:57:31">
     <properties>
     </properties>
     <testcase classname="test exec GetVendorPrefix" name="should not throw any errors" time="0">
@@ -16,7 +16,7 @@
     <system-out/>
     <system-err/>
   </testsuite>
-  <testsuite id="1" name="/home/runner/work/NetSuite-CustomModules-Template/NetSuite-CustomModules-Template/__tests__/CS/customModule_CS-test.js" errors="0" package="/home/runner/work/NetSuite-CustomModules-Template/NetSuite-CustomModules-Template/__tests__/CS/customModule_CS-test.js" hostname="localhost" tests="8" failures="0" time="0.445" timestamp="2026-12-09T19:25:01">
+  <testsuite id="1" name="/home/runner/work/NetSuite-CustomModules-Template/NetSuite-CustomModules-Template/__tests__/CS/customModule_CS-test.js" errors="0" package="/home/runner/work/NetSuite-CustomModules-Template/NetSuite-CustomModules-Template/__tests__/CS/customModule_CS-test.js" hostname="localhost" tests="8" failures="0" time="0.705" timestamp="2023-12-04T04:57:31">
     <properties>
     </properties>
     <testcase classname="pageInit error handling" name="should catch any errors" time="0">
