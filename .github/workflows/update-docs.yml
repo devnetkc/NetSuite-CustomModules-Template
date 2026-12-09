@@ -1,25 +1,25 @@
 # @format
 
-name: Update Documentation
+name: Check Documentation
 on:
   pull_request:
     branches: [main]
+
+permissions:
+  contents: read
 
 jobs:
   run:
     name: Generate Documentation README
     runs-on: ubuntu-latest
-    env:
-      COMMIT_USER: GitHub Actions
-      COMMIT_EMAIL: actions@github.com
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v3
+        uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
         with:
           repository: ${{ github.event.pull_request.head.repo.full_name }}
           ref: ${{ github.event.pull_request.head.ref }}
       - name: Set up Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@3235b876344d2a9aa001b8d1453c930bba69e610 # v3
         with:
           node-version: 16
       - name: Clean install npm dependencies
@@ -28,11 +28,5 @@ jobs:
         run: npm test
       - name: Update documentation
         run: npm run docs
-      - name: Commit changes
-        uses: EndBug/add-and-commit@v9
-        with:
-          author_name: ${{ env.COMMIT_USER }}
-          author_email: ${{ env.COMMIT_EMAIL }}
-          message: '📝 Updating Docs [ci skip]'
-          # Configure for custom directories if required
-          # add: '.' # default '.'
+      - name: Report documentation drift
+        run: git status --short -- docs README.md wiki
