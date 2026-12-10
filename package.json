@@ -45,7 +45,7 @@
     "CI/CD"
   ],
   "author": "Ryan Valizan <ryan@vnetkc.com>",
-  "license": "ISC",
+  "license": "MIT",
   "bugs": {
     "url": "https://github.com/devnetkc/NetSuite-CustomModules-Template/issues"
   },
