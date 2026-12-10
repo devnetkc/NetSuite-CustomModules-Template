@@ -1,4 +1,4 @@
-<addressForm scriptid="custform_247_5132542_661" standard="STANDARDADDRESSFORM">
+<addressForm scriptid="custform_template_address" standard="STANDARDADDRESSFORM">
   <name>Custom Address Form</name>
   <mainFields>
     <defaultFieldGroup>
