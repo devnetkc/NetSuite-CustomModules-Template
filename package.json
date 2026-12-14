@@ -65,7 +65,7 @@
     "jquery": "^3.6.1",
     "jsdoc": "^3.6.11",
     "jsdoc-to-markdown": "^7.1.1",
-    "node-sass": "9.0.0",
+    "sass": "1.99.0",
     "suitecloud-unit-testing-stubs": "^1.0.4"
   }
 }
